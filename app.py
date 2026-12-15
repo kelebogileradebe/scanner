@@ -20,7 +20,7 @@ app = Flask(__name__)
 CORS(app)  # Enable CORS for all routes
 
 # Constants
-PASSWORD = "cosc5"
+PASSWORD = os.environ.get("APP_PASSWORD")
 BASE_URL = "https://www.smartgrocery.co.za/store/"
 
 # Encryption functions
